@@ -1,0 +1,58 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Fitness Profile"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edit_user_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Name"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btn_save_profile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Profile"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btn_go_to_machines"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage My Machines"
+        android:layout_marginTop="40dp"
+        style="@style/Widget.AppCompat.Button.Colored" />
+
+    <Button
+        android:id="@+id/btn_start_workout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start New Workout"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btn_view_machines"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Fitness Machines"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btn_view_history"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Workout History"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
